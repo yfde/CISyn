@@ -2,6 +2,8 @@
 
 [Yufan Deng](https://yufandeng.com/), [Lorenza Prospero](https://eng.ox.ac.uk/people/lorenza-prospero), [Christian Rupprecht](https://chrirupp.github.io/)
 
+**3DV 2027**
+
 [![arXiv](https://img.shields.io/badge/arXiv-2611.18894-b31b1b.svg)](https://arxiv.org/abs/2611.18894)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-CISyn-yellow)](https://huggingface.co/datasets/cisyn/cisyn)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-CISyn--HMR-yellow)](https://huggingface.co/cisyn/hmr)
