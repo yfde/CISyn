@@ -5,8 +5,8 @@
 **3DV 2027**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.18894-b31b1b.svg)](https://arxiv.org/abs/2611.18894)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://cisyn.yufandeng.com)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-CISyn-yellow)](https://huggingface.co/datasets/cisyn/cisyn)
-[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-CISyn--HMR-yellow)](https://huggingface.co/cisyn/hmr)
 
 Official code release for **CISyn**, a large-scale synthetic dataset of close human-human interactions (25,000 sequences) generated with physics simulation and Blender rendering, and **CISyn-HMR**, a human mesh recovery model trained on it.
 
@@ -15,7 +15,7 @@ This repository contains:
 - **Data generation pipeline** (this directory) — physics-based generation of multi-person contact/collision sequences.
 - **[CISyn-HMR](CISyn-HMR/)** — training, evaluation and inference code for the HMR model.
 
-The generated dataset is available at **[HuggingFace: cisyn/cisyn](https://huggingface.co/datasets/cisyn/cisyn)**.
+The generated dataset is available at **[HuggingFace: cisyn/cisyn](https://huggingface.co/datasets/cisyn/cisyn)**; its dataset card describes the splits, file format and annotations.
 
 ---
 
